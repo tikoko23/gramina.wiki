@@ -1,3 +1,4 @@
+# List of Types
 | Type      | Size (bytes) | Kind
 |-----------|--------------|------
 | `byte`    | 1            | Signed integer
@@ -11,6 +12,7 @@
 | `float`   | 4            | Single-precision floating point number
 | `double`  | 8            | Double-precision floating point number
 
+# Implicit Coercion Rules
 Implicit coercion between primitive types `P` and `Q` is possible if any of the following criteria are met:
 - `P` and `Q` are both integer types of the same signedness
 - `P` and `Q` are both floating point types.
