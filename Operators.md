@@ -41,7 +41,11 @@ _Extract_ and _Insert_ are pseudo-operators. They are intended to be used by ope
 
 In an expression such as `lhs[a..b]`:
 - `a` may be omitted if `lhs` is a value of type array, slice or pointer.
-- `b` may be omitted if `lhs` is a value of type array or slice. 
+- `b` may be omitted if `lhs` is a value of type array or slice.
+
+In an expression such as `a[b]`:
+- `a` is the _scriptee_.
+- `b` is the _scripter_.
 
 | Assignment        | Description               |
 |-------------------|---------------------------|
