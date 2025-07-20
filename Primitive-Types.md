@@ -1,4 +1,4 @@
-# List of Types
+# List of Primitive Types
 | Type      | Size (bytes) | Kind
 |-----------|--------------|------
 | `bool`    | 1            | Single bit unsigned integer
