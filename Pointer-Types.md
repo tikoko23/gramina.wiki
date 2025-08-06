@@ -21,7 +21,7 @@ These examples are for the `int` type, but any other type (including pointer typ
 # Conversions
 
 A pointer of type `P&` may be implicitly converted to a pointer of type `Q&` if all of the following criteria are met:
-- `P` is the samA pointer of type `P&` may be explicitly casted to an integral of type `I`.e type as `Q`.
+- `P` is the same type as `Q`.
 - `P` and `Q` have the same constness, or `Q` is `const` and `P` is not.
 
 The following pointer-to-integer and integer-to-pointer conversions are allowed:
